@@ -1,0 +1,40 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+
+.heading{
+  font-family: "Playwrite DE SAS", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.content{
+  font-family: "Playwrite DE SAS", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#dada{
+    height: 100vh;
+    background-image: url(/assets/codioful-formerly-gradienta-rKv4HduvzIE-unsplash.jpg);
+}
+
+#form{
+    width: 400px;
+    background-color: #ffffff00;
+}
+
+#passs > input{
+    padding: 1px;
+    border: none;
+    width: 160px;
+}
+
+#icons div button{
+    border: none;
+
+}
