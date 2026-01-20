@@ -1,25 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Login Page</title>
 
   <script src="https://cdn.tailwindcss.com"></script>
-
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
-  />
-
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="style.css">
   <link rel="shortcut icon" href="/assets/login.png" type="image/x-icon">
 </head>
 
 <body class="min-h-screen flex items-center justify-center bg-gradient-to-br from-gray-100 to-gray-200 px-4">
 
-  <form
-    class="bg-white w-full max-w-md rounded-2xl shadow-xl p-6 sm:p-8 flex flex-col gap-5"
-  >
+  <form id="form" class="bg-white w-full max-w-md rounded-2xl shadow-xl p-6 sm:p-8 flex flex-col gap-5">
 
     <div class="text-center">
       <h1 class="text-2xl font-semibold text-gray-800">Welcome Back</h1>
@@ -28,41 +23,23 @@
 
     <div class="flex flex-col gap-1">
       <label class="text-sm font-medium text-gray-700">Username</label>
-      <input
-        id="inp"
-        type="text"
-        placeholder="Enter username"
-        class="border rounded-md px-3 py-2 focus:ring-2 focus:ring-blue-500 outline-none"
-      />
+      <input id="inp" type="text" placeholder="Enter username"
+        class="border rounded-md px-3 py-2 outline-none focus:ring-2 focus:ring-blue-500">
       <p id="nameError" class="text-red-500 text-xs"></p>
     </div>
 
     <div class="flex flex-col gap-1">
       <label class="text-sm font-medium text-gray-700">E-mail</label>
-      <input
-        id="em"
-        type="email"
-        placeholder="Enter email"
-        class="border rounded-md px-3 py-2 focus:ring-2 focus:ring-blue-500 outline-none"
-      />
+      <input id="em" type="email" placeholder="Enter email"
+        class="border rounded-md px-3 py-2 outline-none focus:ring-2 focus:ring-blue-500">
     </div>
 
     <div class="flex flex-col gap-1">
       <label class="text-sm font-medium text-gray-700">Password</label>
-
       <div class="flex items-center border rounded-md bg-gray-50 px-3">
-        <input
-          id="pwd"
-          type="password"
-          placeholder="Enter password"
-          class="bg-transparent w-full py-2 outline-none"
-        />
-        <i
-          id="eyebtn"
-          class="bi bi-eye text-gray-600 cursor-pointer text-lg"
-        ></i>
+        <input id="pwd" type="password" placeholder="Enter password" class="bg-transparent w-full py-2 outline-none">
+        <i id="eyebtn" class="bi bi-eye text-gray-600 cursor-pointer text-lg"></i>
       </div>
-
       <p id="pwdError" class="text-red-500 text-xs"></p>
     </div>
 
@@ -70,12 +47,17 @@
       <label class="flex items-center gap-1">
         <input type="checkbox" class="accent-blue-600">
         Remember me
-      </label><a href="https://media.makeameme.org/created/forgot-your-password-4fe1158802.jpg" target="_blank" class="text-blue-600 hover:underline">Forgot password?</a></div>
-    <button
-      id="btn" class="mt-2 bg-blue-600 text-white py-2 rounded-md font-medium hover:bg-blue-700 transition active:scale-[0.98]">Sign in</button>
+      </label>
+      <a href="#" class="text-blue-600 hover:underline">Forgot password?</a>
+    </div>
+
+    <button id="btn" class="mt-2 bg-blue-600 text-white py-2 rounded-md font-medium hover:bg-blue-700">
+      Sign in
+    </button>
 
   </form>
 
-  <script src="./script.js"></script>
+  <script src="script.js"></script>
 </body>
+
 </html>

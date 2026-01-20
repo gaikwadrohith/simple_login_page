@@ -1,40 +1,60 @@
-*{
-    margin: 0%;
-    padding: 0%;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-
-.heading{
-  font-family: "Playwrite DE SAS", cursive;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
+#form {
+  animation: fadeUp 0.6s ease forwards;
 }
 
-.content{
-  font-family: "Playwrite DE SAS", cursive;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-#dada{
-    height: 100vh;
-    background-image: url(/assets/codioful-formerly-gradienta-rKv4HduvzIE-unsplash.jpg);
+input {
+  transition:
+    box-shadow 0.2s ease,
+    transform 0.15s ease;
 }
 
-#form{
-    width: 400px;
-    background-color: #ffffff00;
+input:focus {
+  transform: translateY(-1px);
 }
 
-#passs > input{
-    padding: 1px;
-    border: none;
-    width: 160px;
+#eyebtn {
+  transition:
+    transform 0.25s ease,
+    opacity 0.2s ease;
 }
 
-#icons div button{
-    border: none;
-
+#eyebtn:hover {
+  transform: scale(1.1);
 }
+
+.bi-eye-slash {
+  transform: rotate(180deg);
+  opacity: 0.7;
+}
+
+#btn {
+  transition:
+    box-shadow 0.25s ease,
+    transform 0.1s ease;
+}
+
+#btn:hover {
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.35);
+}
+
+#btn:active {
+  transform: scale(0.96);
+}
+
